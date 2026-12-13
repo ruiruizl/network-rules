@@ -1,2 +1,12 @@
-# network-rules
-分流规则订阅目录 · Loon / Surge / Clash
+# 分流规则目录
+
+选择服务，再复制对应客户端的订阅链接。链接指向原仓库的默认分支，已添加的订阅可以继续使用。
+
+| 服务 | 选择建议 |
+| --- | --- |
+| [WeChat](WeChat/) | Loon 提供标准版和完整版，选一份即可。 |
+| [JavDB](JavDB/) | JP 组指定日本节点，Proxy 组使用普通代理。 |
+| [Emby](Emby/) | 按文件名区分通用分流和指定服务直连。 |
+| [Stripchat](Stripchat/) | 按客户端选择 Loon、Surge 或 Clash 格式。 |
+
+在客户端的远程规则集设置中填写链接并选择策略。Clash / Mihomo 使用 YAML 文件时，请按源文件格式配置规则提供者。
